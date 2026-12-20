@@ -12,8 +12,8 @@ I'm a Software Enginner working on various projects and currently Upskilling mys
 | ⭐ **Total Stars Received** | 2 |
 | 💻 **Total Commits** | 49 |
 | 📝 **Lines of Code** | 356,292+ |
-| 👥 **Followers** | 3 |
-| 👤 **Following** | 8 |
+| 👥 **Followers** | 2 |
+| 👤 **Following** | 7 |
 
 </div>
 
@@ -37,7 +37,7 @@ I'm a Software Enginner working on various projects and currently Upskilling mys
 
 <div align="center">
 
-*📅 Last Updated: December 19, 2026 at 03:17 UTC*
+*📅 Last Updated: December 20, 2026 at 02:59 UTC*
 
 *This README is automatically updated using GitHub Actions*
 
